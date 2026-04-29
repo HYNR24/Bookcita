@@ -1,0 +1,211 @@
+/* Importar fuente elegante */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cinzel:wght@400;600;700&display=swap');
+
+body {
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+    min-height: 100vh;
+    font-family: 'Playfair Display', 'Segoe UI', Tahoma, Geneva, Verdana, serif;
+}
+
+.container {
+    max-width: 500px;
+    padding-top: 60px;
+}
+
+#auth-section {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #d4af37;
+    font-weight: 700;
+    font-family: 'Cinzel', 'Playfair Display', serif;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-size: 2.5rem;
+}
+
+h1::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #d4af37, #f4d03f);
+    margin: 15px auto 0;
+}
+
+.nav-tabs {
+    border: none;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nav-tabs .nav-link {
+    color: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 12px 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border-radius: 25px;
+    background: transparent;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #d4af37;
+    background: rgba(212, 175, 55, 0.1);
+    border-color: #d4af37;
+}
+
+.nav-tabs .nav-link.active {
+    background: linear-gradient(135deg, #d4af37, #f4d03f) !important;
+    color: #000000 !important;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    border-color: transparent;
+}
+
+.tab-content {
+    margin-top: 30px;
+}
+
+.form-control {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.form-control:focus {
+    background: rgba(0, 0, 0, 0.7);
+    border-color: #d4af37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+    color: #fff;
+    outline: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #d4af37, #f4d03f);
+    border: none;
+    color: #000000;
+    padding: 14px 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+    background: linear-gradient(135deg, #f4d03f, #d4af37);
+    color: #000000;
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.alert-danger {
+    background: rgba(220, 53, 69, 0.15);
+    border: 1px solid rgba(220, 53, 69, 0.5);
+    color: #ff6b7a;
+    border-radius: 10px;
+    padding: 12px 18px;
+}
+
+.alert-success {
+    background: rgba(25, 135, 84, 0.15);
+    border: 1px solid rgba(25, 135, 84, 0.5);
+    color: #75d19a;
+    border-radius: 10px;
+    padding: 12px 18px;
+}
+
+#app-section {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+#app-section h1 {
+    font-size: 24px;
+}
+
+#app-section h2 {
+    color: #d4af37;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.list-group-item {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.list-group-item:hover {
+    background: rgba(212, 175, 55, 0.15);
+    border-color: rgba(212, 175, 55, 0.5);
+    transform: translateX(5px);
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #c82333, #dc3545);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#auth-section, #app-section {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.tab-pane {
+    animation: fadeIn 0.3s ease-out;
+}
